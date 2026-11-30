@@ -1,0 +1,3 @@
+export const ADDNOTE="ADDNOTE"
+export const DELETENOTE="DELETENOTE"
+export const UPDATENOTE="UPDATENOTE"
